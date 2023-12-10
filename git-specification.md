@@ -15,6 +15,14 @@ test：增加测试。
 chore：构建过程或辅助工具的变动。
 
 revert：回滚到上一个版本。
+-----------------
+## 常用操作
+git  reset 撤销add
+git  status 查看状态
+git log
+git reset --soft HEAD~1 撤销最新的commit
+git show  xxxx  查看某次提交的内容
+
 
 merge：代码合并。
 
